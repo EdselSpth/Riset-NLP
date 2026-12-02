@@ -1,0 +1,9 @@
+Model,Scenario,n_features,hyperparameter (Phase 2)
+LightGBM_Ranker_Fusion,Skenario A (Fusion),388,"n_estimators=100, learning_rate=0.04734, num_leaves=34, max_depth=3, subsample=0.7454, colsample_bytree=0.7184"
+XGBoost_Ranker_Fusion,Skenario A (Fusion),388,"n_estimators=100, learning_rate=0.08513, max_depth=5, subsample=0.6775, colsample_bytree=0.9088, device=cuda"
+SVMRank_Fusion,Skenario A (Fusion),388,"C=0.03149, loss=hinge, dual=True, max_iter=2000"
+Random_Forest_Fusion,Skenario A (Fusion),388,"n_estimators=125, max_depth=10, min_samples_split=2, min_samples_leaf=4"
+LightGBM_Ranker_NLP,Skenario B (Text-Only NLP),384,"n_estimators=75, learning_rate=0.1313, num_leaves=50, max_depth=6, subsample=0.6624, colsample_bytree=0.6624"
+XGBoost_Ranker_NLP,Skenario B (Text-Only NLP),384,"n_estimators=150, learning_rate=0.06606, max_depth=4, subsample=0.9054, colsample_bytree=0.8667, device=cuda"
+SVMRank_NLP,Skenario B (Text-Only NLP),384,"C=0.05343, loss=squared_hinge, dual=False, max_iter=2000"
+Random_Forest_NLP,Skenario B (Text-Only NLP),384,"n_estimators=50, max_depth=6, min_samples_split=8, min_samples_leaf=4"

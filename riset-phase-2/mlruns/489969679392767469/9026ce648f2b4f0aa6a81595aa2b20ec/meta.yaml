@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/EdselSpth/Downloads/Riset TEMP/riset-phase-2/mlruns/489969679392767469/9026ce648f2b4f0aa6a81595aa2b20ec/artifacts
+end_time: 1793930038769
+entry_point_name: ''
+experiment_id: '489969679392767469'
+lifecycle_stage: active
+run_id: 9026ce648f2b4f0aa6a81595aa2b20ec
+run_name: Random_Forest_NLP
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1793930017638
+status: 3
+tags: []
+user_id: EdselSpth

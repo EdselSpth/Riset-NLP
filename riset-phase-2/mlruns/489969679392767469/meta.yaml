@@ -1,0 +1,9 @@
+artifact_location: file:///c:/Users/EdselSpth/Downloads/Riset TEMP/riset-phase-2/mlruns/489969679392767469
+creation_time: 1793929619544
+effective_trace_archival_retention: null
+experiment_id: '489969679392767469'
+last_update_time: 1793929619544
+lifecycle_stage: active
+name: Phase_2_Ranking_Algorithm_SBERT_Advanced_Tuning
+trace_location: null
+workspace: default

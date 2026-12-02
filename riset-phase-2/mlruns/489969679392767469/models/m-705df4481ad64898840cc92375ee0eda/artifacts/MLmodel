@@ -1,0 +1,23 @@
+artifact_path: file:///c:/Users/EdselSpth/Downloads/Riset TEMP/riset-phase-2/mlruns/489969679392767469/models/m-705df4481ad64898840cc92375ee0eda/artifacts
+flavors:
+  lightgbm:
+    code: null
+    data: model.pkl
+    lgb_version: 4.7.0
+    model_class: lightgbm.sklearn.LGBMRanker
+    serialization_format: cloudpickle
+    skops_trusted_types: null
+  python_function:
+    data: model.pkl
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.lightgbm
+    python_version: 3.11.0
+mlflow_version: 3.15.1
+model_id: m-705df4481ad64898840cc92375ee0eda
+model_size_bytes: 124124
+model_uuid: m-705df4481ad64898840cc92375ee0eda
+prompts: null
+run_id: 01941b95d8d24def9443462d43175148
+utc_time_created: '2026-11-06 01:47:10.047922'

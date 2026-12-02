@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/EdselSpth/Downloads/Riset TEMP/riset-phase-2/mlruns/489969679392767469/dab25da73bce421cb85b4f244352a46f/artifacts
+end_time: 1793929900256
+entry_point_name: ''
+experiment_id: '489969679392767469'
+lifecycle_stage: active
+run_id: dab25da73bce421cb85b4f244352a46f
+run_name: LightGBM_Ranker_NLP
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1793929886857
+status: 3
+tags: []
+user_id: EdselSpth

@@ -1,0 +1,10 @@
+artifact_location: file:///c:/Users/EdselSpth/Downloads/Riset TEMP/riset-phase-2/mlruns/489969679392767469/models/m-f4726a9910b14c87977ce61aa98af7ba/artifacts
+creation_timestamp: 1793929856017
+experiment_id: '489969679392767469'
+last_updated_timestamp: 1793929860147
+model_id: m-f4726a9910b14c87977ce61aa98af7ba
+model_type: null
+name: model
+source_run_id: 6efa22dcf527421987fe4735c432fc52
+status: 2
+status_message: null

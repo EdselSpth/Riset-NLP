@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/EdselSpth/Downloads/Riset TEMP/riset-phase-2/mlruns/489969679392767469/f3fa5d1a8099466c865d6883eafe2e8c/artifacts
+end_time: 1793929939278
+entry_point_name: ''
+experiment_id: '489969679392767469'
+lifecycle_stage: active
+run_id: f3fa5d1a8099466c865d6883eafe2e8c
+run_name: XGBoost_Ranker_NLP
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1793929900272
+status: 3
+tags: []
+user_id: EdselSpth

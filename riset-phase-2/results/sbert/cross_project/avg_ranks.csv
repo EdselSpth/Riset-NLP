@@ -1,0 +1,49 @@
+scenario,metric,model,avg_rank
+Skenario A (Fusion),NDCG_5,LightGBM_Ranker_Fusion,2.066666666666667
+Skenario A (Fusion),NDCG_5,XGBoost_Ranker_Fusion,2.5833333333333335
+Skenario A (Fusion),NDCG_5,SVMRank_Fusion,1.4666666666666666
+Skenario A (Fusion),NDCG_5,Random_Forest_Fusion,3.8833333333333333
+Skenario A (Fusion),PairAcc,LightGBM_Ranker_Fusion,2.15
+Skenario A (Fusion),PairAcc,XGBoost_Ranker_Fusion,2.6666666666666665
+Skenario A (Fusion),PairAcc,SVMRank_Fusion,1.2
+Skenario A (Fusion),PairAcc,Random_Forest_Fusion,3.9833333333333334
+Skenario A (Fusion),Spearman,LightGBM_Ranker_Fusion,2.2
+Skenario A (Fusion),Spearman,XGBoost_Ranker_Fusion,2.6166666666666667
+Skenario A (Fusion),Spearman,SVMRank_Fusion,1.2
+Skenario A (Fusion),Spearman,Random_Forest_Fusion,3.9833333333333334
+Skenario A (Fusion),Kendall,LightGBM_Ranker_Fusion,2.15
+Skenario A (Fusion),Kendall,XGBoost_Ranker_Fusion,2.6666666666666665
+Skenario A (Fusion),Kendall,SVMRank_Fusion,1.2
+Skenario A (Fusion),Kendall,Random_Forest_Fusion,3.9833333333333334
+Skenario A (Fusion),MAP,LightGBM_Ranker_Fusion,2.183333333333333
+Skenario A (Fusion),MAP,XGBoost_Ranker_Fusion,2.3
+Skenario A (Fusion),MAP,SVMRank_Fusion,1.5833333333333333
+Skenario A (Fusion),MAP,Random_Forest_Fusion,3.933333333333333
+Skenario A (Fusion),NDCG_full,LightGBM_Ranker_Fusion,2.1666666666666665
+Skenario A (Fusion),NDCG_full,XGBoost_Ranker_Fusion,2.6666666666666665
+Skenario A (Fusion),NDCG_full,SVMRank_Fusion,1.2
+Skenario A (Fusion),NDCG_full,Random_Forest_Fusion,3.966666666666667
+Skenario B (Text-Only NLP),NDCG_5,LightGBM_Ranker_NLP,2.316666666666667
+Skenario B (Text-Only NLP),NDCG_5,XGBoost_Ranker_NLP,2.05
+Skenario B (Text-Only NLP),NDCG_5,SVMRank_NLP,2.6333333333333333
+Skenario B (Text-Only NLP),NDCG_5,Random_Forest_NLP,3.0
+Skenario B (Text-Only NLP),PairAcc,LightGBM_Ranker_NLP,2.4166666666666665
+Skenario B (Text-Only NLP),PairAcc,XGBoost_Ranker_NLP,2.2
+Skenario B (Text-Only NLP),PairAcc,SVMRank_NLP,2.55
+Skenario B (Text-Only NLP),PairAcc,Random_Forest_NLP,2.8333333333333335
+Skenario B (Text-Only NLP),Spearman,LightGBM_Ranker_NLP,2.3833333333333333
+Skenario B (Text-Only NLP),Spearman,XGBoost_Ranker_NLP,2.1666666666666665
+Skenario B (Text-Only NLP),Spearman,SVMRank_NLP,2.5
+Skenario B (Text-Only NLP),Spearman,Random_Forest_NLP,2.95
+Skenario B (Text-Only NLP),Kendall,LightGBM_Ranker_NLP,2.4166666666666665
+Skenario B (Text-Only NLP),Kendall,XGBoost_Ranker_NLP,2.2
+Skenario B (Text-Only NLP),Kendall,SVMRank_NLP,2.55
+Skenario B (Text-Only NLP),Kendall,Random_Forest_NLP,2.8333333333333335
+Skenario B (Text-Only NLP),MAP,LightGBM_Ranker_NLP,2.5
+Skenario B (Text-Only NLP),MAP,XGBoost_Ranker_NLP,2.283333333333333
+Skenario B (Text-Only NLP),MAP,SVMRank_NLP,2.65
+Skenario B (Text-Only NLP),MAP,Random_Forest_NLP,2.566666666666667
+Skenario B (Text-Only NLP),NDCG_full,LightGBM_Ranker_NLP,2.2
+Skenario B (Text-Only NLP),NDCG_full,XGBoost_Ranker_NLP,2.1
+Skenario B (Text-Only NLP),NDCG_full,SVMRank_NLP,2.8666666666666667
+Skenario B (Text-Only NLP),NDCG_full,Random_Forest_NLP,2.8333333333333335

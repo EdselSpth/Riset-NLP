@@ -1,0 +1,17 @@
+sigma_label,metric,n_projects,Wilcoxon,Sign,t-test,Permutation,Bootstrap
+mudah,NDCG_5,6,,,,,2.0
+mudah,NDCG_5,10,1.5,2.0,1.5,1.5,1.0
+mudah,NDCG_5,20,0.8,1.0,0.6,0.6,0.6
+mudah,NDCG_5,30,0.5,0.8,0.5,0.5,0.5
+mudah,PairAcc,6,,,1.0,,0.6
+mudah,PairAcc,10,0.6,0.8,0.6,0.6,0.5
+mudah,PairAcc,20,0.3,0.4,0.3,0.3,0.3
+mudah,PairAcc,30,0.3,0.3,0.3,0.3,0.3
+sulit,NDCG_5,6,,,,,
+sulit,NDCG_5,10,,,,,
+sulit,NDCG_5,20,2.0,,2.0,2.0,2.0
+sulit,NDCG_5,30,1.5,2.0,1.5,1.5,1.5
+sulit,PairAcc,6,,,,,
+sulit,PairAcc,10,,,,,2.0
+sulit,PairAcc,20,1.5,2.0,1.5,1.5,1.5
+sulit,PairAcc,30,1.5,1.5,1.5,1.5,1.5

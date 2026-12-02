@@ -1,0 +1,22 @@
+artifact_path: file:///c:/Users/EdselSpth/Downloads/Riset TEMP/riset-phase-2/mlruns/489969679392767469/models/m-202b1eac2fdb46629750bf7336517b69/artifacts
+flavors:
+  python_function:
+    data: model.ubj
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.xgboost
+    python_version: 3.11.0
+  xgboost:
+    code: null
+    data: model.ubj
+    model_class: xgboost.sklearn.XGBRanker
+    model_format: ubj
+    xgb_version: 3.2.0
+mlflow_version: 3.15.1
+model_id: m-202b1eac2fdb46629750bf7336517b69
+model_size_bytes: 234424
+model_uuid: m-202b1eac2fdb46629750bf7336517b69
+prompts: null
+run_id: f3fa5d1a8099466c865d6883eafe2e8c
+utc_time_created: '2026-11-06 01:52:14.999491'

@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/EdselSpth/Downloads/Riset TEMP/riset-phase-2/mlruns/489969679392767469/6efa22dcf527421987fe4735c432fc52/artifacts
+end_time: 1793929860155
+entry_point_name: ''
+experiment_id: '489969679392767469'
+lifecycle_stage: active
+run_id: 6efa22dcf527421987fe4735c432fc52
+run_name: SVMRank_Fusion
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1793929676030
+status: 3
+tags: []
+user_id: EdselSpth

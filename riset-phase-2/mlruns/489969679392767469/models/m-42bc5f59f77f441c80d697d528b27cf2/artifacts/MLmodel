@@ -1,0 +1,23 @@
+artifact_path: file:///c:/Users/EdselSpth/Downloads/Riset TEMP/riset-phase-2/mlruns/489969679392767469/models/m-42bc5f59f77f441c80d697d528b27cf2/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.11.0
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.9.0
+    skops_trusted_types: null
+mlflow_version: 3.15.1
+model_id: m-42bc5f59f77f441c80d697d528b27cf2
+model_size_bytes: 1637548
+model_uuid: m-42bc5f59f77f441c80d697d528b27cf2
+prompts: null
+run_id: a00aa527fc6a4c4c888b86b3fcc2aaa3
+utc_time_created: '2026-11-06 01:51:22.149092'
